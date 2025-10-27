@@ -2,10 +2,10 @@ schema_version = "1.0.0"
 
 # Example of manifest file for a Blender extension
 # Change the values according to your extension
-id = "my_example_extension"
-version = "1.0.0"
-name = "My Example Extension"
-tagline = "This is another extension"
+id = "odc_public"
+version = "1.1.0"
+name = "Open Dental CAD for Blender"
+tagline = "Dental CAD Tool Package"
 maintainer = "Developer name"
 # Supported types: "add-on", "theme"
 type = "add-on"

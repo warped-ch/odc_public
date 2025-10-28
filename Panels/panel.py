@@ -570,7 +570,7 @@ def execute_operator(self, context):
 class OPENDENTAL_PT_ODCBridges(bpy.types.Panel):
     """ Bridges Panel"""
 
-    bl_idname = "OPENDENTAL_ODCBridges"
+    bl_idname = "OPENDENTAL_PT_ODCBridges"
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"  # blender 2.7 and lower = TOOLS
     bl_category = "ODC"

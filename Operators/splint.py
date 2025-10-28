@@ -384,7 +384,7 @@ class OPENDENTAL_OT_splint_make(bpy.types.Operator):
 
         #t1_stop = process_time()
         #print("Elapsed time during the whole program in seconds:", t1_stop - t1_start)
-        if context.scene.splint_base_model is not "":
+        if context.scene.splint_base_model != "":
             ob.select_set(False)
             bpy.data.objects[context.scene.splint_base_model].select_set(True)
             bpy.context.view_layer.objects.active = bpy.data.objects[context.scene.splint_base_model]

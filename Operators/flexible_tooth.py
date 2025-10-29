@@ -3,7 +3,7 @@ import bpy
 from mathutils import Vector
 
 #Addon imports :
-from Addon_utils.common_utilities import bversion
+from ..Addon_utils.common_utilities import bversion
 
 upper_molar23 = [[198, 89,77], #central pit
            [241, 87, 240,239], #MMR

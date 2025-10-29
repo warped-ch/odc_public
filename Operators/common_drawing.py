@@ -38,7 +38,7 @@ from mathutils.geometry import intersect_line_plane, intersect_point_line, dista
 from bpy_extras.view3d_utils import location_3d_to_region_2d, region_2d_to_vector_3d, region_2d_to_location_3d, region_2d_to_origin_3d
 
 #Addon imports :
-from Addon_utils.common_utilities import dprint
+from ..Addon_utils.common_utilities import dprint
 
 
 

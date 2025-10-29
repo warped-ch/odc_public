@@ -17,8 +17,8 @@ from mathutils import Vector
 from mathutils.geometry import intersect_line_plane, intersect_point_line
 
 #Addon imports :
-import Addon_utils.common_utilities
-import Operators.common_drawing
+from ..Addon_utils import common_utilities
+from . import common_drawing
 
 
 class TextBox(object):

@@ -16,13 +16,13 @@ import bmesh
 from mathutils.bvhtree import BVHTree
 
 #Addon imports :
-import Addon_utils.odcutils
-import Operators.bgl_utils
-from Operators.curve import CurveDataManager
-from Operators.textbox import TextBox
-from Operators.mesh_cut import cross_section_seed_ver1, bound_box
-import Operators.common_drawing
-from Addon_utils.common_utilities import bversion
+from ..Addon_utils import odcutils
+from . import bgl_utils
+from ..Operators.curve import CurveDataManager
+from ..Operators.textbox import TextBox
+from ..Operators.mesh_cut import cross_section_seed_ver1, bound_box
+from . import common_drawing
+from ..Addon_utils.common_utilities import bversion
 
 #import odc.odcmenus.menu_utils as menu_utils
 #import odc.odcmenus.button_data as button_data

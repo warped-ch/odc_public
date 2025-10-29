@@ -21,10 +21,10 @@ from bpy_extras import view3d_utils
 from bpy.props import IntProperty, FloatProperty, BoolProperty, EnumProperty
 
 #Addon imports :
-from Operators import bgl_utils, common_drawing
-from Operators.mesh_cut import edge_loops_from_bmedges, space_evenly_on_path
-from Operators.textbox import TextBox
-from Addon_utils.odcutils import get_settings, obj_list_from_lib, obj_from_lib
+from ..Operators import bgl_utils, common_drawing
+from ..Operators.mesh_cut import edge_loops_from_bmedges, space_evenly_on_path
+from ..Operators.textbox import TextBox
+from ..Addon_utils.odcutils import get_settings, obj_list_from_lib, obj_from_lib
 
 
 

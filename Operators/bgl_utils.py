@@ -23,8 +23,8 @@ from bpy_extras import view3d_utils
 
 #Addon Imports
 
-from Addon_utils.odcutils import get_settings
-from odcmenus import menu_utils, button_data
+from ..Addon_utils.odcutils import get_settings
+from ..odcmenus import menu_utils, button_data
 
 
 

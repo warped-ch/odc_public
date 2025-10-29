@@ -12,8 +12,8 @@ import bpy
 from mathutils import Vector, Matrix
 
 #Addon imports :
-import Addon_utils.odcutils
-from Addon_utils.odcutils import get_settings
+from ..Addon_utils import odcutils
+from ..Addon_utils.odcutils import get_settings
 
 def place_implant(context, implant_space, location,orientation,imp, hardware = True):
     '''

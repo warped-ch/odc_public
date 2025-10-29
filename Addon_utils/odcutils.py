@@ -30,15 +30,14 @@ from mathutils.geometry import intersect_point_line
 
 
 #Addon imports :
-from Addon_utils.common_utilities import bversion
-from Operators import mesh_cut
-from Operators.mesh_cut import edge_loops_from_bmedges
+from .common_utilities import bversion
+from ..Operators import mesh_cut
+from ..Operators.mesh_cut import edge_loops_from_bmedges
 
 
+from .. import __package__ as base_package
 
-#addon name :
-addon_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-addon_name = os.path.basename(addon_path)
+
 ##################################################################
 #Borrowed from retopoflow @CGCookie, Jonathan Wiliamson, Jon Denning, Patrick Moore
 def get_settings():
@@ -46,8 +45,8 @@ def get_settings():
 
         addons = bpy.context.preferences.addons
         
-        get_settings.cached_settings = addons[addon_name].preferences
-   
+        get_settings.cached_settings = addons[base_package].preferences
+    
     return get_settings.cached_settings
 
 get_settings.cached_settings = None

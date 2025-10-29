@@ -5,7 +5,7 @@ import os
 import bpy
 
 #Addon imports :
-from Addon_utils.odcutils import get_settings
+from ..Addon_utils.odcutils import get_settings
 
 
 class SCENE_UL_odc_teeth(bpy.types.UIList):

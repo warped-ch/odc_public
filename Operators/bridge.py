@@ -14,9 +14,9 @@ import bmesh
 from bpy.props import BoolProperty
 
 #Addon imports :
-from Addon_utils import odcutils
-from Addon_utils.odcutils import get_settings
-from Operators import mesh_cut, bridge_methods, bgl_utils, full_arch_methods
+from ..Addon_utils import odcutils
+from ..Addon_utils.odcutils import get_settings
+from ..Operators import mesh_cut, bridge_methods, bgl_utils, full_arch_methods
 
 
 

@@ -10,16 +10,15 @@ from mathutils import Vector, Matrix
 from bpy_extras import view3d_utils
 
 #Addon imports :
-from Addon_utils import odcutils
-from Addon_utils.odcutils import get_settings
-from Addon_utils.common_utilities import bversion
+from ..Addon_utils import odcutils
+from ..Addon_utils.odcutils import get_settings
+from ..Addon_utils.common_utilities import bversion
 
-import odcmenus.menu_utils as menu_utils
-import odcmenus.button_data as button_data
+from ..odcmenus import menu_utils
+from ..odcmenus import button_data
 
-from Operators import crown_methods, full_arch_methods, bgl_utils, classes
-from Operators.curve import CurveDataManager
-from Operators.textbox import TextBox
+from . import crown_methods, full_arch_methods, bgl_utils
+from .textbox import TextBox
 
 '''
 This module handles operators for the crown (and maybe bridge) functionality of ODC

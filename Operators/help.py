@@ -13,10 +13,10 @@ import blf
 from bpy.app.handlers import persistent
 
 #Addon imports : 
-import Addon_utils.odcutils
-import Operators.bridge_methods
+from ..Addon_utils import odcutils
+from . import bridge_methods
 
-from Operators.textbox import TextBox
+from ..Operators.textbox import TextBox
 
 #Module Level globals
 

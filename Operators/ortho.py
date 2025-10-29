@@ -22,14 +22,14 @@ from mathutils.bvhtree import BVHTree
 from bpy_extras import view3d_utils
 
 #Addon imports :
-from Addon_utils.common_utilities import bversion
-from Addon_utils.odcutils import get_settings, obj_list_from_lib, obj_from_lib
+from ..Addon_utils.common_utilities import bversion
+from ..Addon_utils.odcutils import get_settings, obj_list_from_lib, obj_from_lib
 
-import Operators.common_drawing
-import Operators.bgl_utils
-from Operators.mesh_cut import cross_section_seed_ver1, bound_box, edge_loops_from_bmedges
-from Operators.textbox import TextBox
-import odcmenus.menu_utils as menu_utils
+from . import common_drawing
+from . import bgl_utils
+from ..Operators.mesh_cut import cross_section_seed_ver1, bound_box, edge_loops_from_bmedges
+from ..Operators.textbox import TextBox
+from ..odcmenus import menu_utils
 
 
 #TODO, better system for tooth # systems

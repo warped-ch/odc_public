@@ -16,11 +16,11 @@ from mathutils import Vector, Matrix, Quaternion, Color
 from mathutils.bvhtree import BVHTree
 
 #Addon imports : 
-from Addon_utils import odcutils
-from Addon_utils.odcutils import get_com
+from ..Addon_utils import odcutils
+from ..Addon_utils.odcutils import get_com
 
-from Operators import crown_methods
-from Operators.mesh_cut import cross_section_seed_ver1, bound_box
+from ..Operators import crown_methods
+from ..Operators.mesh_cut import cross_section_seed_ver1, bound_box
 
 #enums?
 arch_types = ['MAX','MAND','LR','LL','LA','UR','UL','UA']

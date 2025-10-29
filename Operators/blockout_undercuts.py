@@ -7,7 +7,7 @@ import bpy
 from mathutils import Vector
 
 #Addon Imports
-from Addon_utils import odcutils
+from ..Addon_utils import odcutils
 
 #Popup message box function :
 

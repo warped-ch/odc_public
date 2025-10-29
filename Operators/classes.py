@@ -36,14 +36,11 @@ class CyclesStyleClass(bpy.types.PropertyGroup):
         del bpy.types.ParticleSettings.cycles
 '''
 #Python imports :
-import sys, os, inspect
+import os
 
 #Blender imports :
 import bpy
 
-#Addon imports :
-from odcmenus import button_data
-from odcmenus import menu_utils
 
 #Addon path :
 addons_folder = os.path.abspath('odc_2')

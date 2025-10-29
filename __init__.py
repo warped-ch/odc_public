@@ -50,8 +50,6 @@ from bpy.app.handlers import persistent
 
 #Add Addon path to sys.path :
 addon_path = os.path.dirname(os.path.abspath(__file__))
-if not addon_path in sys.path:
-    sys.path.append(addon_path)
 
 
 #############################################################################################

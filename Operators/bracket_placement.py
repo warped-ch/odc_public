@@ -19,11 +19,11 @@ from mathutils.bvhtree import BVHTree
 from bpy_extras import view3d_utils
 
 #Addon imports :
-from Addon_utils.common_utilities import bversion
-from Addon_utils.odcutils import get_settings, obj_list_from_lib, obj_from_lib
-from Operators import common_drawing, bgl_utils
-from Operators.mesh_cut import cross_section_seed_ver1, bound_box
-from Operators.textbox import TextBox
+from ..Addon_utils.common_utilities import bversion
+from ..Addon_utils.odcutils import get_settings, obj_list_from_lib, obj_from_lib
+from ..Operators import common_drawing, bgl_utils
+from ..Operators.mesh_cut import cross_section_seed_ver1, bound_box
+from ..Operators.textbox import TextBox
 
 class BracketDataManager(object):
     '''

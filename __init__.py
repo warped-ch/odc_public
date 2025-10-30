@@ -21,19 +21,20 @@
 #
 # ##### END GPL LICENSE BLOCK #####
 
-bl_info = {
-    "name": "Open Dental CAD for Blender",
-    "author": "Patrick R. Moore DMD, Georgi Talmazov DDS, Issam Dakir DMD, Raúl Ruiz Vera DDS",
-    "version": (1, 1, 0),
-    "blender": (2, 80, 2),
-    "api": 59393,
-    "location": "3D View -> UI SIDE PANEL ",
-    "description": "Dental CAD Tool Package",
-    "warning": "",
-    "wiki_url": "",
-    "tracker_url": "",
-    "category": "Dental",
-}
+# TODO, anwi: remove
+# bl_info = {
+#     "name": "Open Dental CAD for Blender",
+#     "author": "Patrick R. Moore DMD, Georgi Talmazov DDS, Issam Dakir DMD, Raúl Ruiz Vera DDS",
+#     "version": (1, 1, 0),
+#     "blender": (2, 80, 2),
+#     "api": 59393,
+#     "location": "3D View -> UI SIDE PANEL ",
+#     "description": "Dental CAD Tool Package",
+#     "warning": "",
+#     "wiki_url": "",
+#     "tracker_url": "",
+#     "category": "Dental",
+# }
 
 
 # we need to add the odc subdirectory to be searched for imports
